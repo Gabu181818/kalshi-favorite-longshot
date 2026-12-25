@@ -1,0 +1,4 @@
+rule,trades,expected_c,realized_c,se_c
+edge > 2c,1643,5.76,-0.55,1.89
+edge > 5c,1105,9.8,1.41,2.63
+outside option bid/ask,1787,2.75,-3.58,1.23
